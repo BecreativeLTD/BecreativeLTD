@@ -1,33 +1,67 @@
+<div align="center">
+
 # Becreative LTD
 
-Independent studio building AI-powered products and automation for small and mid-size businesses.
-Registered in England & Wales · Studio in Montréal · English, French, Spanish
+**An independent product studio shipping AI automation and web products for small and mid-size businesses.**
+
+Registered in England & Wales · Studio in Montréal · Built in English, French and Spanish
+
+[![PURIST](https://img.shields.io/badge/PURIST-purist.online-0A0A0A?style=for-the-badge)](https://www.purist.online)
+[![NabLead](https://img.shields.io/badge/NabLead-nablead.com-0A0A0A?style=for-the-badge)](https://www.nablead.com)
+[![Kalqo](https://img.shields.io/badge/Kalqo-kalqo.online-0A0A0A?style=for-the-badge)](https://kalqo.online)
+[![SkillsGraft](https://img.shields.io/badge/SkillsGraft-skillsgraft.com-0A0A0A?style=for-the-badge)](https://www.skillsgraft.com)
+[![Becreative](https://img.shields.io/badge/Becreative-becreativeltd.com-0A0A0A?style=for-the-badge)](https://becreativeltd.com)
+
+</div>
+
+---
 
 ## Products
 
-**PURIST** · [purist.online](https://www.purist.online)
-Workflow automation and AI agents built on n8n and Claude, with a human approval step before anything is sent.
-Also publishes the [SaaS Pricing Index](https://www.purist.online/pages/saas-pricing-index) (300+ tools, prices checked against official pages), 300+ guides and [PURIST News](https://www.purist.online/pages/news).
+| Product | What it does | Built with |
+|---|---|---|
+| **[PURIST](https://www.purist.online)** | Workflow automation and AI agents for SMBs, built on n8n and Claude. Every agent that sends, pays or publishes waits for a human approval first. | Astro · n8n · Claude · Supabase |
+| **[NabLead](https://www.nablead.com)** | Lead capture and follow-up for local businesses: every enquiry answered, logged and followed up. | Astro · n8n |
+| **[Kalqo](https://kalqo.online)** | Free online calculators in 7 languages for everyday money, health and work questions. | Astro |
+| **[SkillsGraft](https://www.skillsgraft.com)** | An online school for practical AI skills, in French, English and Spanish. | Next.js |
+| **[Becreative](https://becreativeltd.com)** | GEO, AEO and SEO agency in 10 languages: getting brands found on Google and named by AI assistants. | Astro |
 
-**NabLead** · [nablead.com](https://www.nablead.com)
-Lead capture and follow-up for local businesses: every enquiry answered, logged and followed up.
+### Public resources from PURIST
 
-**Kalqo** · [kalqo.online](https://kalqo.online)
-Free online calculators in 7 languages, built for everyday money, health and work questions.
+- **[SaaS Pricing Index](https://www.purist.online/pages/saas-pricing-index)**: 300+ software tools, prices checked against official pricing pages.
+- **[PURIST News](https://www.purist.online/pages/news)**: AI and automation news, every figure checked against its sources.
+- **[Guides](https://www.purist.online/pages/blog)**: 300+ comparisons and how-to guides on automation, AI agents and SaaS.
 
-**SkillsGraft** · [skillsgraft.com](https://www.skillsgraft.com)
-An online school for practical AI skills, in French, English and Spanish.
-
-**Becreative** · [becreativeltd.com](https://becreativeltd.com)
-GEO, AEO and SEO agency in 10 languages: helping brands get found on Google and named by AI assistants.
+---
 
 ## How we build
 
-n8n · Claude (Anthropic) · Astro · Next.js · Vercel · Supabase
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,python,nodejs,nextjs,astro,react,tailwind,supabase,postgres,vercel,git&perline=12" alt="Stack" />
+</p>
 
-## Open source here
+**Automation:** n8n, Make, Zapier · **AI:** Claude (Anthropic), Claude Code, MCP · **Data:** Supabase, Google Search Console and GA4 APIs
 
-- **[ai-dream-team](https://github.com/BecreativeLTD/ai-dream-team)**: 100 specialised agent roles for Claude Code
-- **[Becreative-n8n-templates](https://github.com/BecreativeLTD/Becreative-n8n-templates)**: a curated fork of community n8n templates
+**Principles we ship by**
 
-Contact: hello@purist.online
+1. **A human approves before anything leaves.** Agents draft; people send, pay and publish.
+2. **No invented numbers.** Every figure we publish traces back to a source or to our own data.
+3. **The client owns the work.** Workflows live in the client's own accounts, documented and handed over.
+4. **Measured, not guessed.** Search Console, GA4 and real usage decide what we build next.
+
+---
+
+## Open source
+
+| Repository | Description |
+|---|---|
+| **[ai-dream-team](https://github.com/BecreativeLTD/ai-dream-team)** | 100 specialised agent roles for Claude Code, called with `@AgentName`. |
+| **[Becreative-n8n-templates](https://github.com/BecreativeLTD/Becreative-n8n-templates)** | A curated fork of community n8n workflow templates. |
+
+---
+
+<div align="center">
+
+**Work with us:** [hello@purist.online](mailto:hello@purist.online) · [purist.online](https://www.purist.online) · [becreativeltd.com](https://becreativeltd.com)
+
+</div>
