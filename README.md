@@ -53,8 +53,14 @@ Registered in England & Wales · Studio in Montréal · Built in English, French
 
 ## Open source
 
-| Repository | Description |
+| Repository | What it is |
 |---|---|
+| **[n8n-ai-agent-system](https://github.com/BecreativeLTD/n8n-ai-agent-system)** | 48 anonymised n8n workflows (864 nodes) behind an AI-run business: agent HQ, business OS, lead generation, radars. Human approval built in. |
+| **[saas-pricing-index](https://github.com/BecreativeLTD/saas-pricing-index)** | Entry prices of 307 SaaS tools in 32 categories, read on official pricing pages. Open data, JSON and CSV. |
+| **[awesome-ai-automation](https://github.com/BecreativeLTD/awesome-ai-automation)** | 43 hand-picked open-source tools for AI automation: n8n, Claude, MCP, agents, scraping, memory, orchestration. |
+| **[ai-dream-team](https://github.com/BecreativeLTD/ai-dream-team)** | 100 specialised agent roles for Claude Code, called with `@AgentName`. |
+
+---|---|
 | **[ai-dream-team](https://github.com/BecreativeLTD/ai-dream-team)** | 100 specialised agent roles for Claude Code, called with `@AgentName`. |
 | **[Becreative-n8n-templates](https://github.com/BecreativeLTD/Becreative-n8n-templates)** | A curated fork of community n8n workflow templates. |
 
