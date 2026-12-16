@@ -34,6 +34,20 @@ Registered in England & Wales · Studio in Montréal · Built in English, French
 
 ---
 
+## Latest from PURIST News
+
+<!-- NEWS:START -->
+- `Dec 16` [Four US states sue OpenAI, Anthropic, Google and Meta to halt the riskiest AI models](https://www.purist.online/pages/news/states-sue-ai-labs-over-ultrahazardous-model-development)
+- `Dec 16` [n8n opens its AI workflow Assistant to self-hosted Enterprise teams in public beta](https://www.purist.online/pages/news/n8n-assistant-public-beta-for-self-hosted-enterprise)
+- `Dec 16` [AI-Hulud worm spreads by poisoning Agents.md and Claude.md files that coding agents load](https://www.purist.online/pages/news/ai-hulud-worm-targets-coding-agents-via-config)
+- `Dec 16` [GitHub Copilot retires Claude Haiku 4.5, Grok 4.6 and three other models](https://www.purist.online/pages/news/github-copilot-retires-five-models-what-to-switch)
+- `Dec 16` [Meta launches Muse AI agent in India with nearly 20 local brand connectors](https://www.purist.online/pages/news/meta-muse-launches-in-india-with-nearly-20)
+<!-- NEWS:END -->
+
+<sub>Updated every day from the [PURIST News feed](https://www.purist.online/rss.xml) by a GitHub Action in this repository.</sub>
+
+---
+
 ## How we build
 
 <p>
@@ -58,9 +72,6 @@ Registered in England & Wales · Studio in Montréal · Built in English, French
 | **[n8n-ai-agent-system](https://github.com/BecreativeLTD/n8n-ai-agent-system)** | 48 anonymised n8n workflows (864 nodes) behind an AI-run business: agent HQ, business OS, lead generation, radars. Human approval built in. |
 | **[saas-pricing-index](https://github.com/BecreativeLTD/saas-pricing-index)** | Entry prices of 307 SaaS tools in 32 categories, read on official pricing pages. Open data, JSON and CSV. |
 | **[awesome-ai-automation](https://github.com/BecreativeLTD/awesome-ai-automation)** | 43 hand-picked open-source tools for AI automation: n8n, Claude, MCP, agents, scraping, memory, orchestration. |
-| **[ai-dream-team](https://github.com/BecreativeLTD/ai-dream-team)** | 100 specialised agent roles for Claude Code, called with `@AgentName`. |
-
----|---|
 | **[ai-dream-team](https://github.com/BecreativeLTD/ai-dream-team)** | 100 specialised agent roles for Claude Code, called with `@AgentName`. |
 | **[Becreative-n8n-templates](https://github.com/BecreativeLTD/Becreative-n8n-templates)** | A curated fork of community n8n workflow templates. |
 
