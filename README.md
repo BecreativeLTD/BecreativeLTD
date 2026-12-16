@@ -73,7 +73,7 @@ Registered in England & Wales · Studio in Montréal · Built in English, French
 | **[saas-pricing-index](https://github.com/BecreativeLTD/saas-pricing-index)** | Entry prices of 307 SaaS tools in 32 categories, read on official pricing pages. Open data, JSON and CSV. |
 | **[awesome-ai-automation](https://github.com/BecreativeLTD/awesome-ai-automation)** | 43 hand-picked open-source tools for AI automation: n8n, Claude, MCP, agents, scraping, memory, orchestration. |
 | **[ai-dream-team](https://github.com/BecreativeLTD/ai-dream-team)** | 100 specialised agent roles for Claude Code, called with `@AgentName`. |
-| **[Becreative-n8n-templates](https://github.com/BecreativeLTD/Becreative-n8n-templates)** | A curated fork of community n8n workflow templates. |
+| **[Becreative-n8n-templates](https://github.com/BecreativeLTD/Becreative-n8n-templates)** | A fork of [awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates), kept in sync: community n8n workflow templates. |
 
 ---
 
