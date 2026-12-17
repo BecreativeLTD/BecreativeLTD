@@ -37,11 +37,11 @@ Registered in England & Wales · Studio in Montréal · Built in English, French
 ## Latest from PURIST News
 
 <!-- NEWS:START -->
+- `Dec 16` [Google DeepMind launches Gemini Titanium, a cyber defense model for vetted partners only](https://www.purist.online/pages/news/gemini-titanium-googles-vetted-access-cyber-defense-model)
 - `Dec 16` [Four US states sue OpenAI, Anthropic, Google and Meta to halt the riskiest AI models](https://www.purist.online/pages/news/states-sue-ai-labs-over-ultrahazardous-model-development)
 - `Dec 16` [n8n opens its AI workflow Assistant to self-hosted Enterprise teams in public beta](https://www.purist.online/pages/news/n8n-assistant-public-beta-for-self-hosted-enterprise)
 - `Dec 16` [AI-Hulud worm spreads by poisoning Agents.md and Claude.md files that coding agents load](https://www.purist.online/pages/news/ai-hulud-worm-targets-coding-agents-via-config)
 - `Dec 16` [GitHub Copilot retires Claude Haiku 4.5, Grok 4.6 and three other models](https://www.purist.online/pages/news/github-copilot-retires-five-models-what-to-switch)
-- `Dec 16` [Meta launches Muse AI agent in India with nearly 20 local brand connectors](https://www.purist.online/pages/news/meta-muse-launches-in-india-with-nearly-20)
 <!-- NEWS:END -->
 
 <sub>Updated every day from the [PURIST News feed](https://www.purist.online/rss.xml) by a GitHub Action in this repository.</sub>
