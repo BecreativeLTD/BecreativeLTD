@@ -28,20 +28,23 @@ Registered in England & Wales · Studio in Montréal · Built in English, French
 
 ### Public resources from PURIST
 
-- **[SaaS Pricing Index](https://www.purist.online/pages/saas-pricing-index)**: 300+ software tools, prices checked against official pricing pages.
+- **[AI Influencer Studio](https://www.purist.online/ai-influencer)**: create an AI influencer and keep the same face in every photo, video and trend. 30 free credits.
+- **[MCP connectors](https://www.purist.online/pages/mcp)**: use PURIST inside Claude and ChatGPT. A Studio connector to create images and videos, a Research connector to search guides, prices and news.
+- **[SaaS Pricing Index](https://www.purist.online/pages/saas-pricing-index)**: 307 software tools, prices checked against official pricing pages.
 - **[PURIST News](https://www.purist.online/pages/news)**: AI and automation news, every figure checked against its sources.
-- **[Guides](https://www.purist.online/pages/blog)**: 300+ comparisons and how-to guides on automation, AI agents and SaaS.
+- **[Guides](https://www.purist.online/pages/blog)**: 321 comparisons and how-to guides on automation, AI agents and SaaS.
+- **[Free tools](https://www.purist.online/pages/free-tools)**: 55 browser tools, no signup: n8n expression tester, cron builder, deliverability checker and more.
 
 ---
 
 ## Latest from PURIST News
 
 <!-- NEWS:START -->
-- `Dec 16` [Google DeepMind launches Gemini Titanium, a cyber defense model for vetted partners only](https://www.purist.online/pages/news/gemini-titanium-googles-vetted-access-cyber-defense-model)
-- `Dec 16` [Four US states sue OpenAI, Anthropic, Google and Meta to halt the riskiest AI models](https://www.purist.online/pages/news/states-sue-ai-labs-over-ultrahazardous-model-development)
-- `Dec 16` [n8n opens its AI workflow Assistant to self-hosted Enterprise teams in public beta](https://www.purist.online/pages/news/n8n-assistant-public-beta-for-self-hosted-enterprise)
-- `Dec 16` [AI-Hulud worm spreads by poisoning Agents.md and Claude.md files that coding agents load](https://www.purist.online/pages/news/ai-hulud-worm-targets-coding-agents-via-config)
-- `Dec 16` [GitHub Copilot retires Claude Haiku 4.5, Grok 4.6 and three other models](https://www.purist.online/pages/news/github-copilot-retires-five-models-what-to-switch)
+- `Dec 18` [Lovable now builds native iOS and Android apps and guides them through store submission](https://www.purist.online/pages/news/lovable-adds-native-ios-and-android-app-building)
+- `Dec 18` [Meta opens Muse Realtime Voice to developers at $1.41 per hour of audio](https://www.purist.online/pages/news/meta-muse-realtime-voice-api-price-benchmarks-delegation)
+- `Dec 18` [Thinking Machines opens Inkling Interaction, a real-time AI model that acts while it talks](https://www.purist.online/pages/news/thinking-machines-inkling-interaction-real-time-ai-preview)
+- `Dec 18` [Mistral 5 Flash and Nano: open-weight reasoning models with 1M context land on Vercel](https://www.purist.online/pages/news/mistral-5-flash-and-nano-open-weight-models)
+- `Dec 18` [Anthropic's Claude Quick Write lets you dictate and draft in almost any desktop app](https://www.purist.online/pages/news/claude-quick-write-dictate-into-almost-any-desktop)
 <!-- NEWS:END -->
 
 <sub>Updated every day from the [PURIST News feed](https://www.purist.online/rss.xml) by a GitHub Action in this repository.</sub>
