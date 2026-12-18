@@ -40,11 +40,11 @@ Registered in England & Wales · Studio in Montréal · Built in English, French
 ## Latest from PURIST News
 
 <!-- NEWS:START -->
-- `Dec 18` [Lovable now builds native iOS and Android apps and guides them through store submission](https://www.purist.online/pages/news/lovable-adds-native-ios-and-android-app-building)
-- `Dec 18` [Meta opens Muse Realtime Voice to developers at $1.41 per hour of audio](https://www.purist.online/pages/news/meta-muse-realtime-voice-api-price-benchmarks-delegation)
-- `Dec 18` [Thinking Machines opens Inkling Interaction, a real-time AI model that acts while it talks](https://www.purist.online/pages/news/thinking-machines-inkling-interaction-real-time-ai-preview)
-- `Dec 18` [Mistral 5 Flash and Nano: open-weight reasoning models with 1M context land on Vercel](https://www.purist.online/pages/news/mistral-5-flash-and-nano-open-weight-models)
-- `Dec 18` [Anthropic's Claude Quick Write lets you dictate and draft in almost any desktop app](https://www.purist.online/pages/news/claude-quick-write-dictate-into-almost-any-desktop)
+- `Dec 18` [Google expected parent and school backlash to default Gemini, FTC documents show](https://www.purist.online/pages/news/google-foresaw-gemini-backlash-in-schools-report-says)
+- `Dec 18` [Google Finance arrives on iPhone worldwide, with AI that explains your portfolio](https://www.purist.online/pages/news/google-finance-ios-app-launches-with-ai-portfolio)
+- `Dec 18` [Anthropic publishes Claude Conjectures, hundreds of AI biology ideas for labs to test](https://www.purist.online/pages/news/anthropic-claude-conjectures-ai-biology-ideas-to-test)
+- `Dec 18` [Anthropic adds quick write dictation and live translation to Claude voice features](https://www.purist.online/pages/news/claude-adds-quick-write-dictation-and-live-translation)
+- `Dec 18` [Arm and Anthropic extend the Model Hardware Standard to robots and factory machines](https://www.purist.online/pages/news/arm-and-anthropic-push-mhs-into-robots)
 <!-- NEWS:END -->
 
 <sub>Updated every day from the [PURIST News feed](https://www.purist.online/rss.xml) by a GitHub Action in this repository.</sub>
