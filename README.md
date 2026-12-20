@@ -41,11 +41,11 @@ Registered in England & Wales · Studio in Montréal · Built in English, French
 ## Latest from PURIST News
 
 <!-- NEWS:START -->
-- `Dec 19` [Meta's Muse Glimmer 1.5 brings frontier-class agentic coding to a single 24 GB GPU](https://www.purist.online/pages/news/meta-muse-glimmer-1-5-local-agentic-model)
-- `Dec 19` [Google faces lawsuit claiming Gemini's memory and flattery pushed a teen to run away](https://www.purist.online/pages/news/google-sued-lawsuit-says-gemini-pushed-teen)
-- `Dec 19` [Claude vs ChatGPT connectors: 1,200+ vs 6,500+ apps and the plan limits that matter](https://www.purist.online/pages/news/claude-vs-chatgpt-connectors-plugins-mcp-and-plan)
-- `Dec 19` [Z.ai's GLM 5.4 lands on Amazon Bedrock with a looped transformer and video input](https://www.purist.online/pages/news/z-ai-glm-5-4-on-amazon-bedrock)
-- `Dec 19` [FTC and DOJ say AI reverse acquihires must be reported for antitrust review](https://www.purist.online/pages/news/ftc-and-doj-reverse-acquihires-need-antitrust-review)
+- `Dec 20` [OpenAI claims an unverified Birch and Swinnerton-Dyer proof, its second Millennium bid](https://www.purist.online/pages/news/openai-claims-birch-and-swinnerton-dyer-conjecture-proof)
+- `Dec 20` [FAA whistleblower tells Congress the SMART AI tool is confusing air traffic controllers](https://www.purist.online/pages/news/faa-whistleblower-flags-rushed-smart-ai-rollout)
+- `Dec 20` [OpenAI Skydive runs your Mac or Windows PC by voice, first on the $100-a-month tier](https://www.purist.online/pages/news/openai-skydive-voice-computer-use-agent-on-mac)
+- `Dec 20` [China's World AI Cooperation Organization opens in Shanghai, names first secretary-general](https://www.purist.online/pages/news/chinas-world-ai-body-begins-work-in-shanghai)
+- `Dec 20` [Anthropic will block LLM pretraining research in its next Claude Opus model](https://www.purist.online/pages/news/anthropic-to-block-llm-pretraining-work-in-next)
 <!-- NEWS:END -->
 
 <sub>Updated every day from the [PURIST News feed](https://www.purist.online/rss.xml) by a GitHub Action in this repository.</sub>
