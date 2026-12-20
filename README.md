@@ -73,6 +73,9 @@ Registered in England & Wales · Studio in Montréal · Built in English, French
 
 | Repository | What it is |
 |---|---|
+| **[ai-crawler-check](https://github.com/BecreativeLTD/ai-crawler-check)** | Can ChatGPT, Claude, Perplexity, Google and Bing read your site? robots.txt for 16 crawlers, then a live request as each one to catch firewall blocks. CLI and GitHub Action, zero dependencies. |
+| **[stateless-mcp](https://github.com/BecreativeLTD/stateless-mcp)** | Remote MCP servers with OAuth 2.1 and no database: Streamable HTTP, dynamic client registration, PKCE, signed tokens. Node, Vercel, Cloudflare Workers, Deno. |
+| **[ai-budget-guard](https://github.com/BecreativeLTD/ai-budget-guard)** | A hard floor under your OpenRouter balance: an n8n workflow that pauses AI workflows before the credit runs out, a fail-closed guard for apps, a CLI. |
 | **[n8n-ai-agent-system](https://github.com/BecreativeLTD/n8n-ai-agent-system)** | 48 anonymised n8n workflows (864 nodes) behind an AI-run business: agent HQ, business OS, lead generation, radars. Human approval built in. |
 | **[saas-pricing-index](https://github.com/BecreativeLTD/saas-pricing-index)** | Entry prices of 307 SaaS tools in 32 categories, read on official pricing pages. Open data, JSON and CSV. |
 | **[awesome-ai-automation](https://github.com/BecreativeLTD/awesome-ai-automation)** | 43 hand-picked open-source tools for AI automation: n8n, Claude, MCP, agents, scraping, memory, orchestration. |
