@@ -41,11 +41,11 @@ Registered in England & Wales · Studio in Montréal · Built in English, French
 ## Latest from PURIST News
 
 <!-- NEWS:START -->
-- `Dec 21` [GitHub Copilot adds OpenAI's GPT-Ada as an invite-only preview for Business and Enterprise](https://www.purist.online/pages/news/openais-gpt-ada-enters-github-copilot)
-- `Dec 21` [Apple Watch Audio Intelligence brings Siri Recap and Live Rewind to the wrist](https://www.purist.online/pages/news/apple-watch-audio-intelligence-siri-recap-and-live)
-- `Dec 21` [Vercel BotID now explains why traffic was flagged, with reason categories on Priority projects](https://www.purist.online/pages/news/vercel-botid-adds-reason-categories-for-flagged-traffic)
-- `Dec 21` [Huawei's Atlas 950 bets on 524,288 slower chips to close the gap with Nvidia](https://www.purist.online/pages/news/huawei-atlas-950-how-524-288-chips-aim)
-- `Dec 21` [Deleted Google Cloud post says AI answers broke the old crawl-and-click deal for websites](https://www.purist.online/pages/news/deleted-google-post-ai-answers-break-web-search)
+- `Dec 22` [Cloudflare rate limits now count traffic across all 340+ data centers in early access](https://www.purist.online/pages/news/cloudflare-global-rate-limiting-enters-early-access)
+- `Dec 22` [Epic Games bans AI training on its game content as its COO bets on AI-built games](https://www.purist.online/pages/news/epic-games-bans-ai-training-on-its-game)
+- `Dec 22` [Proton launches Proton Translate, a free private AI translator with a DeepL-compatible API](https://www.purist.online/pages/news/proton-translate-free-private-ai-translator-and-api)
+- `Dec 22` [OpenAI and Anthropic reportedly pitch nine-figure deals for unreleased AI models](https://www.purist.online/pages/news/openai-anthropic-pitch-paid-access-to-unreleased-models)
+- `Dec 22` [New York signs two AI laws: training data summaries and provenance labels on AI content](https://www.purist.online/pages/news/new-york-ai-laws-training-data-summaries)
 <!-- NEWS:END -->
 
 <sub>Updated every day from the [PURIST News feed](https://www.purist.online/rss.xml) by a GitHub Action in this repository.</sub>
