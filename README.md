@@ -41,11 +41,11 @@ Registered in England & Wales · Studio in Montréal · Built in English, French
 ## Latest from PURIST News
 
 <!-- NEWS:START -->
-- `Dec 22` [Cloudflare rate limits now count traffic across all 340+ data centers in early access](https://www.purist.online/pages/news/cloudflare-global-rate-limiting-enters-early-access)
-- `Dec 22` [Epic Games bans AI training on its game content as its COO bets on AI-built games](https://www.purist.online/pages/news/epic-games-bans-ai-training-on-its-game)
-- `Dec 22` [Proton launches Proton Translate, a free private AI translator with a DeepL-compatible API](https://www.purist.online/pages/news/proton-translate-free-private-ai-translator-and-api)
-- `Dec 22` [OpenAI and Anthropic reportedly pitch nine-figure deals for unreleased AI models](https://www.purist.online/pages/news/openai-anthropic-pitch-paid-access-to-unreleased-models)
-- `Dec 22` [New York signs two AI laws: training data summaries and provenance labels on AI content](https://www.purist.online/pages/news/new-york-ai-laws-training-data-summaries)
+- `Dec 23` [Zuora lifts open-weight agent recall to 93.3% with AWS AgentCore and multi-turn RL](https://www.purist.online/pages/news/zuora-trains-open-weight-agent-on-traces-93)
+- `Dec 23` [Vercel AI Gateway adds batch processing in beta at provider batch prices, zero markup](https://www.purist.online/pages/news/vercel-ai-gateway-adds-batch-processing-in-beta)
+- `Dec 23` [Moonshot's Kimi K3.2 Flash ties K3.1 Pro on benchmarks but uses 3.4 times the output tokens](https://www.purist.online/pages/news/kimi-k3-2-flash-moonshots-cheap-fast-model)
+- `Dec 23` [Grammarly owner Superhuman to pay up to $3.5M over AI Expert Review name use](https://www.purist.online/pages/news/grammarly-settles-expert-review-ai-lawsuit-for-up)
+- `Dec 23` [Vercel drops 10 included Agent Investigations from Observability Plus for new teams](https://www.purist.online/pages/news/vercel-ends-included-agent-investigations-for-new-teams)
 <!-- NEWS:END -->
 
 <sub>Updated every day from the [PURIST News feed](https://www.purist.online/rss.xml) by a GitHub Action in this repository.</sub>
