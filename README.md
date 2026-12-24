@@ -41,11 +41,11 @@ Registered in England & Wales · Studio in Montréal · Built in English, French
 ## Latest from PURIST News
 
 <!-- NEWS:START -->
-- `Dec 23` [Zuora lifts open-weight agent recall to 93.3% with AWS AgentCore and multi-turn RL](https://www.purist.online/pages/news/zuora-trains-open-weight-agent-on-traces-93)
-- `Dec 23` [Vercel AI Gateway adds batch processing in beta at provider batch prices, zero markup](https://www.purist.online/pages/news/vercel-ai-gateway-adds-batch-processing-in-beta)
-- `Dec 23` [Moonshot's Kimi K3.2 Flash ties K3.1 Pro on benchmarks but uses 3.4 times the output tokens](https://www.purist.online/pages/news/kimi-k3-2-flash-moonshots-cheap-fast-model)
-- `Dec 23` [Grammarly owner Superhuman to pay up to $3.5M over AI Expert Review name use](https://www.purist.online/pages/news/grammarly-settles-expert-review-ai-lawsuit-for-up)
-- `Dec 23` [Vercel drops 10 included Agent Investigations from Observability Plus for new teams](https://www.purist.online/pages/news/vercel-ends-included-agent-investigations-for-new-teams)
+- `Dec 24` [OpenAI adds layered stereo audio generation to ChatGPT and Codex, no API yet](https://www.purist.online/pages/news/chatgpt-and-codex-add-layered-stereo-audio-generation)
+- `Dec 24` [Vercel MCP Observability now tracks the response sizes that fill agent context windows](https://www.purist.online/pages/news/vercel-mcp-observability-adds-tool-response-size-tracking)
+- `Dec 24` [Friend's AI pendant jumps to $999 a month as founder cites $500 to $900 inference cost](https://www.purist.online/pages/news/friend-ai-pendant-now-costs-999-a-month)
+- `Dec 24` [Anthropic's new crypto safeguards make Claude Opus 5.6 refuse broad areas of math](https://www.purist.online/pages/news/claude-opus-5-6-crypto-safeguards-block-much)
+- `Dec 24` [Vercel Drives now open to SDK, CLI and REST API access without a running Sandbox](https://www.purist.online/pages/news/vercel-drives-now-work-without-a-sandbox-sdk)
 <!-- NEWS:END -->
 
 <sub>Updated every day from the [PURIST News feed](https://www.purist.online/rss.xml) by a GitHub Action in this repository.</sub>
