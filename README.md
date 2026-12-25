@@ -41,11 +41,11 @@ Registered in England & Wales · Studio in Montréal · Built in English, French
 ## Latest from PURIST News
 
 <!-- NEWS:START -->
-- `Dec 24` [OpenAI adds layered stereo audio generation to ChatGPT and Codex, no API yet](https://www.purist.online/pages/news/chatgpt-and-codex-add-layered-stereo-audio-generation)
-- `Dec 24` [Vercel MCP Observability now tracks the response sizes that fill agent context windows](https://www.purist.online/pages/news/vercel-mcp-observability-adds-tool-response-size-tracking)
-- `Dec 24` [Friend's AI pendant jumps to $999 a month as founder cites $500 to $900 inference cost](https://www.purist.online/pages/news/friend-ai-pendant-now-costs-999-a-month)
-- `Dec 24` [Anthropic's new crypto safeguards make Claude Opus 5.6 refuse broad areas of math](https://www.purist.online/pages/news/claude-opus-5-6-crypto-safeguards-block-much)
-- `Dec 24` [Vercel Drives now open to SDK, CLI and REST API access without a running Sandbox](https://www.purist.online/pages/news/vercel-drives-now-work-without-a-sandbox-sdk)
+- `Dec 25` [Simon Willison shows how Datasette plugins ship from template to PyPI with Claude Code](https://www.purist.online/pages/news/simon-willisons-datasette-plugin-workflow-step-by-step)
+- `Dec 25` [Vercel open-sources vgpu, a WebGPU library that lets coding agents test their own shaders](https://www.purist.online/pages/news/vercel-vgpu-lets-coding-agents-test-webgpu-shaders)
+- `Dec 25` [Google DeepMind's MultiVerse benchmark: top AI agent still fails close to a third of tasks](https://www.purist.online/pages/news/deepmind-multiverse-best-ai-agent-fails-close)
+- `Dec 25` [Singapore moves to charge Megaspeed, the firm at the centre of NVIDIA's chip scandal](https://www.purist.online/pages/news/singapore-to-charge-megaspeed-in-nvidia-chip-scandal)
+- `Dec 25` [Rabbit R1 gets OS3 update, turning it into a voice remote for agents on 20 devices](https://www.purist.online/pages/news/rabbit-r1-os3-update-voice-remote-for-ai)
 <!-- NEWS:END -->
 
 <sub>Updated every day from the [PURIST News feed](https://www.purist.online/rss.xml) by a GitHub Action in this repository.</sub>
