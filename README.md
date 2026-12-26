@@ -41,11 +41,11 @@ Registered in England & Wales · Studio in Montréal · Built in English, French
 ## Latest from PURIST News
 
 <!-- NEWS:START -->
-- `Dec 25` [Simon Willison shows how Datasette plugins ship from template to PyPI with Claude Code](https://www.purist.online/pages/news/simon-willisons-datasette-plugin-workflow-step-by-step)
-- `Dec 25` [Vercel open-sources vgpu, a WebGPU library that lets coding agents test their own shaders](https://www.purist.online/pages/news/vercel-vgpu-lets-coding-agents-test-webgpu-shaders)
-- `Dec 25` [Google DeepMind's MultiVerse benchmark: top AI agent still fails close to a third of tasks](https://www.purist.online/pages/news/deepmind-multiverse-best-ai-agent-fails-close)
-- `Dec 25` [Singapore moves to charge Megaspeed, the firm at the centre of NVIDIA's chip scandal](https://www.purist.online/pages/news/singapore-to-charge-megaspeed-in-nvidia-chip-scandal)
-- `Dec 25` [Rabbit R1 gets OS3 update, turning it into a voice remote for agents on 20 devices](https://www.purist.online/pages/news/rabbit-r1-os3-update-voice-remote-for-ai)
+- `Dec 26` [Nature study: AI invented over 100,000 fake citations in 2025 research papers](https://www.purist.online/pages/news/ai-made-100-000-fake-citations-in-2025)
+- `Dec 26` [Google replaces Gemini Gems with Skills for all users, Workspace switch set for 2027](https://www.purist.online/pages/news/google-replaces-gemini-gems-with-skills-what-changes)
+- `Dec 26` [Apple fixed 798 iOS flaws in 2026, up from 356, as AI speeds up bug hunting](https://www.purist.online/pages/news/ai-bug-surge-apple-fixed-798-ios-flaws)
+- `Dec 26` [Alibaba HappyShrimp 2.0 clones singing voices, accents included, from reference tracks](https://www.purist.online/pages/news/alibaba-happyshrimp-2-0-ai-music-model-that)
+- `Dec 26` [Tencent's Hy4.1 Flash runs office tasks for 5 cents, against nearly 40 for DeepSeek](https://www.purist.online/pages/news/tencent-hy4-1-flash-cheap-open-weight-office)
 <!-- NEWS:END -->
 
 <sub>Updated every day from the [PURIST News feed](https://www.purist.online/rss.xml) by a GitHub Action in this repository.</sub>
