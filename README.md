@@ -41,11 +41,11 @@ Registered in England & Wales · Studio in Montréal · Built in English, French
 ## Latest from PURIST News
 
 <!-- NEWS:START -->
-- `Dec 26` [Nature study: AI invented over 100,000 fake citations in 2025 research papers](https://www.purist.online/pages/news/ai-made-100-000-fake-citations-in-2025)
-- `Dec 26` [Google replaces Gemini Gems with Skills for all users, Workspace switch set for 2027](https://www.purist.online/pages/news/google-replaces-gemini-gems-with-skills-what-changes)
-- `Dec 26` [Apple fixed 798 iOS flaws in 2026, up from 356, as AI speeds up bug hunting](https://www.purist.online/pages/news/ai-bug-surge-apple-fixed-798-ios-flaws)
-- `Dec 26` [Alibaba HappyShrimp 2.0 clones singing voices, accents included, from reference tracks](https://www.purist.online/pages/news/alibaba-happyshrimp-2-0-ai-music-model-that)
-- `Dec 26` [Tencent's Hy4.1 Flash runs office tasks for 5 cents, against nearly 40 for DeepSeek](https://www.purist.online/pages/news/tencent-hy4-1-flash-cheap-open-weight-office)
+- `Dec 27` [Vibe printing: Claude Code and ChatGPT now turn text prompts into 3D printed objects](https://www.purist.online/pages/news/vibe-printing-ai-agents-that-design-and-3d)
+- `Dec 27` [OpenAI claims its AI proved the strong Birch and Swinnerton-Dyer conjecture, pending review](https://www.purist.online/pages/news/openai-ai-claims-stronger-birch-and-swinnerton-dyer)
+- `Dec 27` [GitHub secret scanning now detects Anthropic OAuth tokens and blocks them at push](https://www.purist.online/pages/news/github-secret-scanning-now-blocks-anthropic-oauth-tokens)
+- `Dec 27` [Vercel AI Gateway adds Auto Routing that picks models by difficulty and cache state](https://www.purist.online/pages/news/vercel-ai-gateway-auto-routing-how-vercel-auto)
+- `Dec 27` [Anthropic's internal Model 7 solves hard problems without showing its reasoning, METR finds](https://www.purist.online/pages/news/anthropic-model-7-reasons-without-showing-work-metr)
 <!-- NEWS:END -->
 
 <sub>Updated every day from the [PURIST News feed](https://www.purist.online/rss.xml) by a GitHub Action in this repository.</sub>
