@@ -41,11 +41,11 @@ Registered in England & Wales · Studio in Montréal · Built in English, French
 ## Latest from PURIST News
 
 <!-- NEWS:START -->
-- `Dec 27` [Vibe printing: Claude Code and ChatGPT now turn text prompts into 3D printed objects](https://www.purist.online/pages/news/vibe-printing-ai-agents-that-design-and-3d)
-- `Dec 27` [OpenAI claims its AI proved the strong Birch and Swinnerton-Dyer conjecture, pending review](https://www.purist.online/pages/news/openai-ai-claims-stronger-birch-and-swinnerton-dyer)
-- `Dec 27` [GitHub secret scanning now detects Anthropic OAuth tokens and blocks them at push](https://www.purist.online/pages/news/github-secret-scanning-now-blocks-anthropic-oauth-tokens)
-- `Dec 27` [Vercel AI Gateway adds Auto Routing that picks models by difficulty and cache state](https://www.purist.online/pages/news/vercel-ai-gateway-auto-routing-how-vercel-auto)
-- `Dec 27` [Anthropic's internal Model 7 solves hard problems without showing its reasoning, METR finds](https://www.purist.online/pages/news/anthropic-model-7-reasons-without-showing-work-metr)
+- `Dec 28` [n8n pitches its open-source Nod agent against Meta Muse in an 11-tool comparison](https://www.purist.online/pages/news/n8ns-nod-vs-meta-muse-11-personal-ai)
+- `Dec 28` [Anthropic disables Umber Finch, a hidden device check inside Claude Desktop](https://www.purist.online/pages/news/anthropic-disables-umber-finch-device-check-in-claude)
+- `Dec 28` [Google bars unapproved AI agents from Ad Manager and DV360 starting January 2027](https://www.purist.online/pages/news/google-bans-unapproved-ai-agents-from-ad-manager)
+- `Dec 28` [Google DeepMind researchers say coordination, not task skill, holds back AI's economic impact](https://www.purist.online/pages/news/deepmind-coordination-is-ais-missing-economic-skill)
+- `Dec 27` [AI-assisted attacks on 50+ Chinese payment firms exploit direct corporate bank links](https://www.purist.online/pages/news/ai-attacks-hit-50-chinese-payment-firms-via)
 <!-- NEWS:END -->
 
 <sub>Updated every day from the [PURIST News feed](https://www.purist.online/rss.xml) by a GitHub Action in this repository.</sub>
