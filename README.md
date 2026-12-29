@@ -41,11 +41,11 @@ Registered in England & Wales · Studio in Montréal · Built in English, French
 ## Latest from PURIST News
 
 <!-- NEWS:START -->
-- `Dec 28` [n8n pitches its open-source Nod agent against Meta Muse in an 11-tool comparison](https://www.purist.online/pages/news/n8ns-nod-vs-meta-muse-11-personal-ai)
-- `Dec 28` [Anthropic disables Umber Finch, a hidden device check inside Claude Desktop](https://www.purist.online/pages/news/anthropic-disables-umber-finch-device-check-in-claude)
-- `Dec 28` [Google bars unapproved AI agents from Ad Manager and DV360 starting January 2027](https://www.purist.online/pages/news/google-bans-unapproved-ai-agents-from-ad-manager)
-- `Dec 28` [Google DeepMind researchers say coordination, not task skill, holds back AI's economic impact](https://www.purist.online/pages/news/deepmind-coordination-is-ais-missing-economic-skill)
-- `Dec 27` [AI-assisted attacks on 50+ Chinese payment firms exploit direct corporate bank links](https://www.purist.online/pages/news/ai-attacks-hit-50-chinese-payment-firms-via)
+- `Dec 29` [Sony's PlayStation privacy policy has allowed AI training on user data since September](https://www.purist.online/pages/news/sony-playstation-policy-allows-ai-training-on-user)
+- `Dec 29` [Anthropic pulls hidden Umber Finch device check from Claude apps and deletes data](https://www.purist.online/pages/news/anthropic-pulls-hidden-umber-finch-check-from-claude)
+- `Dec 29` [OpenAI makes revenue its top metric over user growth ahead of a 2027 IPO](https://www.purist.online/pages/news/openai-puts-revenue-ahead-of-user-growth-before)
+- `Dec 29` [Worst hacks of 2026: AI attack kits, OpenAI agents and a $6.3B Binance theft](https://www.purist.online/pages/news/worst-hacks-of-2026-ai-attack-kits)
+- `Dec 29` [Amazon Health AI was talked into describing a patient data flaw, Rein Security says](https://www.purist.online/pages/news/amazon-health-ai-tricked-into-describing-a-code)
 <!-- NEWS:END -->
 
 <sub>Updated every day from the [PURIST News feed](https://www.purist.online/rss.xml) by a GitHub Action in this repository.</sub>
