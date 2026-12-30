@@ -41,11 +41,11 @@ Registered in England & Wales · Studio in Montréal · Built in English, French
 ## Latest from PURIST News
 
 <!-- NEWS:START -->
-- `Dec 29` [Sony's PlayStation privacy policy has allowed AI training on user data since September](https://www.purist.online/pages/news/sony-playstation-policy-allows-ai-training-on-user)
-- `Dec 29` [Anthropic pulls hidden Umber Finch device check from Claude apps and deletes data](https://www.purist.online/pages/news/anthropic-pulls-hidden-umber-finch-check-from-claude)
-- `Dec 29` [OpenAI makes revenue its top metric over user growth ahead of a 2027 IPO](https://www.purist.online/pages/news/openai-puts-revenue-ahead-of-user-growth-before)
-- `Dec 29` [Worst hacks of 2026: AI attack kits, OpenAI agents and a $6.3B Binance theft](https://www.purist.online/pages/news/worst-hacks-of-2026-ai-attack-kits)
-- `Dec 29` [Amazon Health AI was talked into describing a patient data flaw, Rein Security says](https://www.purist.online/pages/news/amazon-health-ai-tricked-into-describing-a-code)
+- `Dec 30` [ChatGPT, Claude and Meta's Muse memory features are building deep personal user profiles](https://www.purist.online/pages/news/ai-agent-memory-is-building-deep-personal-user)
+- `Dec 30` [Anthropic extends 30-day data retention to Claude Opus 5.6 for ZDR customers](https://www.purist.online/pages/news/claude-opus-5-6-now-needs-30-day)
+- `Dec 30` [Google is removing Camera Coach from Pixel 10 and Pixel 11 phones on January 31, 2027](https://www.purist.online/pages/news/google-removes-pixel-camera-coach-on-january-31)
+- `Dec 30` [Alphabet flags Gemini 4 code theft as material, stays silent on model weights](https://www.purist.online/pages/news/gemini-4-code-theft-alphabet-tells-sec-it)
+- `Dec 30` [Nvidia backed 139 startup deals in 2026, and its crisis now puts that pace in doubt](https://www.purist.online/pages/news/nvidias-139-startup-deals-in-2026-face)
 <!-- NEWS:END -->
 
 <sub>Updated every day from the [PURIST News feed](https://www.purist.online/rss.xml) by a GitHub Action in this repository.</sub>
