@@ -41,11 +41,11 @@ Registered in England & Wales · Studio in Montréal · Built in English, French
 ## Latest from PURIST News
 
 <!-- NEWS:START -->
-- `Dec 30` [ChatGPT, Claude and Meta's Muse memory features are building deep personal user profiles](https://www.purist.online/pages/news/ai-agent-memory-is-building-deep-personal-user)
-- `Dec 30` [Anthropic extends 30-day data retention to Claude Opus 5.6 for ZDR customers](https://www.purist.online/pages/news/claude-opus-5-6-now-needs-30-day)
-- `Dec 30` [Google is removing Camera Coach from Pixel 10 and Pixel 11 phones on January 31, 2027](https://www.purist.online/pages/news/google-removes-pixel-camera-coach-on-january-31)
-- `Dec 30` [Alphabet flags Gemini 4 code theft as material, stays silent on model weights](https://www.purist.online/pages/news/gemini-4-code-theft-alphabet-tells-sec-it)
-- `Dec 30` [Nvidia backed 139 startup deals in 2026, and its crisis now puts that pace in doubt](https://www.purist.online/pages/news/nvidias-139-startup-deals-in-2026-face)
+- `Dec 31` [AWS SageMaker inference recommendations now benchmark LLMs on your HyperPod cluster](https://www.purist.online/pages/news/sagemaker-inference-recommendations-arrive-on-hyperpod)
+- `Dec 31` [How to turn off the Gemini box in Google Docs and Workspace smart features](https://www.purist.online/pages/news/turn-off-gemini-in-google-docs-and-workspace)
+- `Dec 31` [Vercel AI Gateway puts Moonshot's Kimi K3.2 Flash behind audited-only routing with no markup](https://www.purist.online/pages/news/kimi-k3-2-flash-joins-vercel-ai-gateway)
+- `Dec 31` [Senpex swaps developer SQL for an MCP server on Bedrock AgentCore, answers under 60 seconds](https://www.purist.online/pages/news/senpex-runs-dispatch-analytics-on-a-bedrock-agentcore)
+- `Dec 31` [Dropbox saves 40 hours per product launch with an AWS Quick content pipeline](https://www.purist.online/pages/news/dropbox-saves-40-hours-per-launch-with-aws)
 <!-- NEWS:END -->
 
 <sub>Updated every day from the [PURIST News feed](https://www.purist.online/rss.xml) by a GitHub Action in this repository.</sub>
