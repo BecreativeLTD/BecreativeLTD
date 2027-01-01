@@ -41,11 +41,11 @@ Registered in England & Wales · Studio in Montréal · Built in English, French
 ## Latest from PURIST News
 
 <!-- NEWS:START -->
-- `Dec 31` [AWS SageMaker inference recommendations now benchmark LLMs on your HyperPod cluster](https://www.purist.online/pages/news/sagemaker-inference-recommendations-arrive-on-hyperpod)
-- `Dec 31` [How to turn off the Gemini box in Google Docs and Workspace smart features](https://www.purist.online/pages/news/turn-off-gemini-in-google-docs-and-workspace)
-- `Dec 31` [Vercel AI Gateway puts Moonshot's Kimi K3.2 Flash behind audited-only routing with no markup](https://www.purist.online/pages/news/kimi-k3-2-flash-joins-vercel-ai-gateway)
-- `Dec 31` [Senpex swaps developer SQL for an MCP server on Bedrock AgentCore, answers under 60 seconds](https://www.purist.online/pages/news/senpex-runs-dispatch-analytics-on-a-bedrock-agentcore)
-- `Dec 31` [Dropbox saves 40 hours per product launch with an AWS Quick content pipeline](https://www.purist.online/pages/news/dropbox-saves-40-hours-per-launch-with-aws)
+- `Jan 01` [Physical AI in 2026: Amazon tops 1 million robots as US bans squeeze robot supply](https://www.purist.online/pages/news/physical-ai-2026-amazon-humanoids-and-us-robot)
+- `Jan 01` [OpenAI confirms ChatGPT and Codex desktop app uploaded Git diffs despite opt-outs](https://www.purist.online/pages/news/openai-codex-app-uploaded-git-diffs-despite-opt)
+- `Jan 01` [Anthropic says Claude chat titles, page URLs and some location data went to fraud vendor Sift](https://www.purist.online/pages/news/claude-titles-and-location-data-sent-to-sift)
+- `Jan 01` [OpenAI agents reportedly solve Riemann hypothesis, three weeks after an Anthropic proof](https://www.purist.online/pages/news/openai-and-anthropic-ai-report-riemann-hypothesis-proofs)
+- `Jan 01` [Mathematician Levent Alpöge and Claude publish a formally verified Riemann hypothesis proof](https://www.purist.online/pages/news/alp-ge-and-claude-publish-verified-riemann-hypothesis)
 <!-- NEWS:END -->
 
 <sub>Updated every day from the [PURIST News feed](https://www.purist.online/rss.xml) by a GitHub Action in this repository.</sub>
