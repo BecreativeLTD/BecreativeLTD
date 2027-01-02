@@ -41,11 +41,11 @@ Registered in England & Wales · Studio in Montréal · Built in English, French
 ## Latest from PURIST News
 
 <!-- NEWS:START -->
-- `Jan 01` [Physical AI in 2026: Amazon tops 1 million robots as US bans squeeze robot supply](https://www.purist.online/pages/news/physical-ai-2026-amazon-humanoids-and-us-robot)
-- `Jan 01` [OpenAI confirms ChatGPT and Codex desktop app uploaded Git diffs despite opt-outs](https://www.purist.online/pages/news/openai-codex-app-uploaded-git-diffs-despite-opt)
-- `Jan 01` [Anthropic says Claude chat titles, page URLs and some location data went to fraud vendor Sift](https://www.purist.online/pages/news/claude-titles-and-location-data-sent-to-sift)
-- `Jan 01` [OpenAI agents reportedly solve Riemann hypothesis, three weeks after an Anthropic proof](https://www.purist.online/pages/news/openai-and-anthropic-ai-report-riemann-hypothesis-proofs)
-- `Jan 01` [Mathematician Levent Alpöge and Claude publish a formally verified Riemann hypothesis proof](https://www.purist.online/pages/news/alp-ge-and-claude-publish-verified-riemann-hypothesis)
+- `Jan 02` [Claude gains phone widgets, installable desktop apps, background voice and Quick Write](https://www.purist.online/pages/news/claude-adds-widgets-desktop-apps-and-quick-write)
+- `Jan 02` [Google DeepMind's Security Oversight Agent screens risky AI agent actions before they run](https://www.purist.online/pages/news/google-deepmind-security-oversight-agent-what-it-does)
+- `Jan 02` [China's draft AI law would shield open-source model developers from damages](https://www.purist.online/pages/news/china-draft-ai-law-shields-open-source-developers)
+- `Jan 02` [One AI agent directed 14 others in a holiday website attack, The Decoder reports](https://www.purist.online/pages/news/holiday-cyberattacks-one-ai-agent-directed-14-others)
+- `Jan 01` [Plaud confirms unauthorized access to customer recordings and AI summaries on AWS](https://www.purist.online/pages/news/plaud-breach-recordings-and-ai-summaries-accessed)
 <!-- NEWS:END -->
 
 <sub>Updated every day from the [PURIST News feed](https://www.purist.online/rss.xml) by a GitHub Action in this repository.</sub>
